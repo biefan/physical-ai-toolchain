@@ -42,6 +42,9 @@ terraform init && terraform apply
 
 Deploy [VPN Gateway](vpn/) or proceed to [Cluster Setup](../002-setup/).
 
+<!-- BEGIN_TF_DOCS -->
+<!-- END_TF_DOCS -->
+
 <!-- markdownlint-disable MD036 -->
 *🤖 Crafted with precision by ✨Copilot following brilliant human instruction,
 then carefully refined by our team of discerning human reviewers.*
