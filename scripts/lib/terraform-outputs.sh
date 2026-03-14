@@ -4,6 +4,12 @@
 
 TERRAFORM_DIR="${TERRAFORM_DIR:-$(dirname "${BASH_SOURCE[0]}")/../../deploy/001-iac}"
 
+ISAAC_LAB_IMAGE_VERSION="${ISAAC_LAB_IMAGE_VERSION:-2.3.2}"
+ISAAC_LAB_IMAGE_REPOSITORY="${ISAAC_LAB_IMAGE_REPOSITORY:-nvcr.io/nvidia/isaac-lab}"
+ISAAC_LAB_IMAGE="${ISAAC_LAB_IMAGE:-${ISAAC_LAB_IMAGE_REPOSITORY}:${ISAAC_LAB_IMAGE_VERSION}}"
+
+export ISAAC_LAB_IMAGE_VERSION ISAAC_LAB_IMAGE_REPOSITORY ISAAC_LAB_IMAGE
+
 # Read Terraform outputs from the specified directory into TF_OUTPUT
 # Returns 1 if Terraform state cannot be read (non-fatal for scripts)
 read_terraform_outputs() {

@@ -25,7 +25,7 @@ WORKFLOW OPTIONS:
     -t, --task NAME               IsaacLab task (default: Isaac-Velocity-Rough-Anymal-C-v0)
     -n, --num-envs COUNT          Number of environments (default: 2048)
     -m, --max-iterations N        Maximum iterations (empty to unset)
-    -i, --image IMAGE             Container image (default: nvcr.io/nvidia/isaac-lab:2.3.2)
+    -i, --image IMAGE             Container image (default: ISAAC_LAB_IMAGE from scripts/lib/terraform-outputs.sh)
     -p, --payload-root DIR        Runtime extraction root (default: /workspace/isaac_payload)
     -b, --backend BACKEND         Training backend: skrl (default), rsl_rl
 
@@ -89,7 +89,7 @@ workflow="$REPO_ROOT/workflows/osmo/train.yaml"
 task="${TASK:-Isaac-Velocity-Rough-Anymal-C-v0}"
 num_envs="${NUM_ENVS:-2048}"
 max_iterations="${MAX_ITERATIONS:-}"
-image="${IMAGE:-nvcr.io/nvidia/isaac-lab:2.3.2}"
+image="${IMAGE:-$ISAAC_LAB_IMAGE}"
 payload_root="${PAYLOAD_ROOT:-/workspace/isaac_payload}"
 backend="${TRAINING_BACKEND:-skrl}"
 
